@@ -530,6 +530,12 @@
       background: #111;
     }
 
+    @media (min-width: 1600px) and (min-height: 1100px) {
+      .home-gallery-frame {
+        height: calc(100svh - var(--header-h) - 118px);
+      }
+    }
+
     .giant-wordmark-wrap {
       margin-bottom: clamp(-96px, -6.8vw, -28px);
     }
@@ -548,6 +554,11 @@
     .home-gallery-image[src$="/5-gallery.png"] {
       transform: translateX(4%) scale(1.08);
       transform-origin: center top;
+    }
+
+    .home-gallery-image[src$="/6.png"],
+    .home-gallery-image[src$="/7.png"] {
+      filter: grayscale(100%) contrast(1.08);
     }
 
     .home-gallery-image.is-active {
@@ -2363,7 +2374,8 @@
                 <div class="program-entry-type"><span class="program-entry-indicator" aria-hidden="true">▾</span> Workshop</div>
               </div>
               <div class="program-event-content">
-                <div class="program-speaker-content program-speaker-content-text-only">
+                <div class="program-speaker-content">
+                  <img class="program-speaker-photo-grayscale" src="IMG/Programm:Bilder/Portrait_Lemmi.png" alt="Lemmi Karnop">
                   <div>
                     <p>Wie (re-)konstruieren verwaltende Dokumente, die uns in unserem Alltag begleiten, die Gesellschaft und ihre Individuen? Das ist die Kernfrage des interdisziplinären Forschungsprojekts »Identität im bürokratischen System«, das bislang aktuelle Formulare, Ausweise und Verträge untersucht hat.</p>
                     <p>Am Freitag, den 06.11., haben wir die Möglichkeit, im Hessischen Staatsarchiv Darmstadt die Perspektiven der Arbeit auf historische Verwaltungsstrukturen zu eröffnen. Teilnehmende erwartet:</p>
@@ -2784,7 +2796,9 @@
       { src: "IMG/Programm:Bilder/4.jpg", alt: "Sprecher vor einer Präsentation" },
       { src: "IMG/Programm:Bilder/5-gallery.png", alt: "Vortrag bei einer Veranstaltung" },
       { src: "IMG/Programm:Bilder/6.jpg", alt: "Vortragende bei einer Präsentation" },
-      { src: "IMG/Programm:Bilder/7.jpg", alt: "Vortragende vor einer Präsentation" }
+      { src: "IMG/Programm:Bilder/7.jpg", alt: "Vortragende vor einer Präsentation" },
+      { src: "IMG/Programm:Bilder/6.png", alt: "Teilnehmende beim Workshop im Archivmagazin" },
+      { src: "IMG/Programm:Bilder/7.png", alt: "Teilnehmende besprechen ein Formular beim Workshop" }
     ];
     let activeHomeGalleryPhoto = 0;
     let activeHomeGalleryLayer = 0;
